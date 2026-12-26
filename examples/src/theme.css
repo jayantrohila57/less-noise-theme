@@ -1,0 +1,29 @@
+:root {
+  --surface: #161616;
+  --foreground: #f5f5f5;
+  --muted: #a3a3a3;
+  --accent: #91b4e0;
+}
+
+.dashboard {
+  display: grid;
+  gap: 1.5rem;
+  padding: 2rem;
+  color: var(--foreground);
+  background: var(--surface);
+}
+
+.dashboard article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+}
+
+.dashboard article:hover {
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+
+.dashboard time {
+  color: var(--muted);
+}

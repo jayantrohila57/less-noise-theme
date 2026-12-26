@@ -19,5 +19,6 @@ A clear description of what the bug is.
 
 **Environment**
 - OS:
-- Browser:
-- Node version:
+- VS Code version:
+- Less Noise Dark or Light:
+- Affected language or workbench area:

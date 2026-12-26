@@ -1,27 +1,18 @@
-# Contributing to codethread-black
+# Contributing to Less Noise
 
-Thanks for your interest in contributing!
+## Local development
 
-## Getting started
+1. Clone the repository.
+2. Generate both themes: `python3 scripts/build-themes.py`.
+3. Open the project in VS Code and launch an Extension Development Host (F5).
+4. Test **Less Noise Dark** and **Less Noise Light** with a sample project.
 
-1. Fork the repository and clone your fork.
-2. Install dependencies and follow the setup steps in the [README](README.md).
-3. Create a branch for your change: `git checkout -b feat/short-description`.
+The palette and role mapping live in `scripts/build-themes.py`; change the source, regenerate the themes, and verify both variants. Keep the extension identifier and the legacy dark settings identifier intact.
 
-## Making changes
+## Before submitting a change
 
-- Keep pull requests focused on a single change.
-- Follow the existing code style and run the project's lint/type-check/test scripts (see `package.json`) before opening a PR.
-- Never commit secrets or real `.env` files.
+Check editor syntax, settings, keyboard focus, the command palette, terminal ANSI colors, search, Git diffs and diagnostics, including focused and inactive states. Attach relevant before/after screenshots and avoid unrelated edits.
 
-## Reporting bugs and requesting features
+Build a local package with `npx --yes --package @vscode/vsce vsce package --no-dependencies`. Install the generated VSIX in a test profile, not a production release.
 
-Use the issue templates on GitHub. For security issues, see [SECURITY.md](SECURITY.md).
-
-## Code of Conduct
-
-This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By participating you agree to uphold it.
-
-## License
-
-By contributing, you agree that your contributions are licensed under the project's [Apache-2.0 License](LICENSE.md).
+Please open a focused pull request. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [LICENSE.md](LICENSE.md).

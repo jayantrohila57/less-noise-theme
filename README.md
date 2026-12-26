@@ -1,53 +1,69 @@
-<p align="center"><img src=".github/brand/readme-banner.png" alt="Codethread Black: A dark VS Code theme. The editor chrome stays black so the code is what you see." width="100%" /></p>
+<p align="center"><img src=".github/brand/readme-banner.png" alt="Less Noise — Less distraction. More code." width="100%" /></p>
 
-# Codethread Black
+# Less Noise Theme
 
-A dark Visual Studio Code theme. The editor chrome stays black so the code is what you see.
+**Less distraction. More code.**
 
-Install it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black).
+Less Noise is a focus-first color theme for Visual Studio Code. Its understated workbench keeps your attention on the editor, while deliberately visible controls and semantic colors help you navigate, edit, and debug.
 
-**Latest version:** see the [Marketplace version history](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black&ssr=false#version-history) · **Requires:** VS Code 1.63.0 or newer (`engines.vscode: ^1.63.0` in `package.json`)
+## Two appearances
 
-![Codethread Black](https://github.com/jayantrohila57/codethread-black/blob/master/images/1.jpeg?raw=true)
+| Less Noise Dark | Less Noise Light |
+| --- | --- |
+| Deep neutral surfaces, light ink, and restrained syntax colors. | Clean white surfaces, dark ink, and restrained syntax colors. |
+| <img src=".github/brand/logo-mark-dark.png" alt="Dark logo" width="80" /> | <img src=".github/brand/logo-mark-light.png" alt="Light logo" width="80" /> |
 
-## Install
+## Screenshots
 
-In VS Code, open Extensions, search for Codethread Black, and install it. Then open the Command Palette and run "Preferences: Color Theme". Pick Codethread Black.
+| Dark | Light |
+| --- | --- |
+| ![React and TypeScript in Dark](images/screenshots/dark-tsx.png) | ![React and TypeScript in Light](images/screenshots/light-tsx.png) |
+| ![JSON configuration in Dark](images/screenshots/dark-json.png) | ![JSON configuration in Light](images/screenshots/light-json.png) |
+| ![Python in Dark](images/screenshots/dark-python.png) | ![Python in Light](images/screenshots/light-python.png) |
+| ![CSS in Dark](images/screenshots/dark-css.png) | ![CSS in Light](images/screenshots/light-css.png) |
+| ![Deliberate diagnostic in Dark](images/screenshots/dark-diagnostics.png) | ![Deliberate diagnostic in Light](images/screenshots/light-diagnostics.png) |
 
-Or from a terminal:
+Captures from Visual Studio Code using original example files. The optional [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme) supplies the file icons shown; Less Noise does not bundle or require it.
 
-```bash
+## Features
+
+- **Code-first hierarchy:** Neutral editor, sidebar, panel and tab surfaces reduce competing visual emphasis.
+- **Coordinated palettes:** Dark and light appearances use the same semantic roles, inspired by the [coss ui color system](https://coss.com/ui/docs/styling).
+- **Borderless workspace:** Barely tinted sidebar surfaces, muted inactive tabs and controls, and scroll handles that appear only during interaction. Active controls and keyboard focus remain distinct.
+- **Readable source:** Neutral syntax places brighter literal values above quieter keys, identifiers and punctuation. Bracket pairs use neutral gray. Selective italic syntax and bold declarations reinforce the same visual hierarchy. A restrained blue family plus a small violet accent distinguishes imports, attribute values, type references, calls and annotations; vivid colors are reserved for meaningful status signals.
+- **Terminal:** Dedicated foreground, selection, cursor, and 16 adaptive ANSI colors for both appearances.
+- **Everyday workbench:** Explicit colors for settings, command palette, suggestions, notifications, search matches, diagnostics, Git changes, diffs, and debugging.
+- **Lightweight:** A declarative theme collection with no activation code or runtime configuration.
+
+## Installation
+
+1. Open Extensions in Visual Studio Code.
+2. Search for **Less Noise Theme**.
+3. Install the extension, then open **Preferences: Color Theme**.
+4. Choose **Less Noise Dark** or **Less Noise Light**.
+
+[View on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black)
+
+```sh
 code --install-extension JayantRohila.codethread-black
 ```
 
-## Theme file
+### Existing installations
 
-The theme is `themes/codethread-black.json`. It contributes one dark theme, labeled Codethread Black, and needs VS Code 1.63 or newer.
+Less Noise was formerly Codethread Black. The published extension identifier remains `jayantrohila.codethread-black`, and the dark appearance retains its historical settings identifier to preserve existing theme selections and customizations.
 
-## Brand
+## Design
 
-<img src=".github/brand/logo-lockup-on-light.png#gh-light-mode-only" alt="Codethread Black logo" height="56" /><img src=".github/brand/logo-lockup-on-dark.png#gh-dark-mode-only" alt="Codethread Black logo" height="56" />
+Our goal is a quiet editor that emphasizes code over surrounding interface chrome. Inactive UI is intentionally low-contrast; Less Noise is not a high-contrast accessibility theme. The UI uses a neutral hierarchy, avoids decorative accent colors, and reserves distinct colors for meaningful states and syntax. The COSS UI semantic roles are adapted to VS Code's workbench and terminal rather than copying web CSS verbatim.
 
-**A dark VS Code theme. The editor chrome stays black so the code is what you see.**
+<img src=".github/brand/palette.png" alt="Less Noise light and dark palette reference" width="100%" />
 
-Brand assets live in [`.github/brand`](.github/brand): logo mark (SVG and PNG), wordmark (SVG), light and dark lockups, app icons (512, 192 and 32 px), an Open Graph image (1200×630), a GitHub social preview (1280×640), this README banner, an X/LinkedIn banner (1500×500) and a palette sheet.
+The icon's six vertical bars gradually diminish, representing the reduction of visual noise. Both approved SVG variants are in [the brand kit](.github/brand).
 
-| Role | Hex | Source |
-| --- | --- | --- |
-| Editor background | `#000000` | `editor.background` |
-| Editor foreground | `#ffffff` | `editor.foreground` |
-| Token grey | `#b4b4b8` | `tokenColors (most used)` |
-| Token slate | `#6e819f` | `tokenColors` |
-| Token teal | `#76abae` | `tokenColors` |
+## Development and feedback
 
-Type: No web typeface (it is an editor theme). Brand images are set in Geist and Geist Mono.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Report visibility and contrast issues through [GitHub Issues](https://github.com/jayantrohila57/codethread-black/issues), including the appearance, VS Code version, affected area and a screenshot if possible.
 
-## License
+[Changelog](CHANGELOG.md) · [Apache-2.0 license](LICENSE.md) · [Sponsor](https://github.com/sponsors/jayantrohila57)
 
-Apache-2.0. See [LICENSE](LICENSE).
-
-## Sponsor
-
-If you find this project useful, consider supporting its development:
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/jayantrohila57)
+Created by Jayant Rohila.

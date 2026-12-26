@@ -1,10 +1,10 @@
 {
 	"name": "codethread-black",
-	"displayName": "Codethread Black",
-	"description": "It's a dark black theme made only for concentrating on the actual code rather than the surrounding. providing better code visibility and no distracting borders works best in dark areas.",
-	"version": "2.2.5",
+	"displayName": "Less Noise Theme",
+	"description": "Focus-first dark and light VS Code themes: quiet workbench, restrained blue and violet syntax, vivid diagnostics, more attention on code.",
+	"version": "2.3.0",
 	"publisher": "jayantrohila",
-	"homepage": "https://github.com/jayantrohila57/codethread-black/releases",
+	"homepage": "https://github.com/jayantrohila57/codethread-black#readme",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/jayantrohila57/codethread-black"
@@ -13,24 +13,22 @@
 		"vscode": "^1.63.0"
 	},
 	"scripts": {
-		"package": "vsce package",
-		"publish": "vsce publish --baseImagesUrl /images/logo.png"
+		"generate": "python3 scripts/build-themes.py",
+		"test": "python3 scripts/test-themes.py",
+		"package": "npx --yes --package @vscode/vsce vsce package --no-dependencies"
 	},
 	"keywords": [
-		"dark theme for vs code",
-		"black theme",
-		"Borderless",
-		"latest theme",
-		"best theme",
-		"jet black theme",
+		"less noise",
 		"theme",
-		"vs code",
-		"code thread",
-		"dark",
+		"dark theme",
+		"light theme",
+		"minimal",
+		"focus",
 		"color theme",
-		"borderless",
-		"Jayant Rohila",
-		"codeThreads"
+		"neutral",
+		"VS Code",
+		"distraction-free",
+		"borderless"
 	],
 	"categories": [
 		"Themes"
@@ -39,13 +37,24 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Codethread Black",
+				"label": "Less Noise Dark",
 				"uiTheme": "vs-dark",
-				"path": "./themes/codethread-black.json"
+				"path": "./themes/codethread-black.json",
+				"id": "Codethread Black"
+			},
+			{
+				"label": "Less Noise Light",
+				"uiTheme": "vs",
+				"path": "./themes/less-noise-light.json"
 			}
 		]
 	},
-	"dependencies": {
-		"vsce": "^2.13.0"
+	"license": "Apache-2.0",
+	"galleryBanner": {
+		"color": "#080808",
+		"theme": "dark"
+	},
+	"bugs": {
+		"url": "https://github.com/jayantrohila57/codethread-black/issues"
 	}
 }

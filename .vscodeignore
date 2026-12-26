@@ -2,3 +2,9 @@
 .vscode-test/**
 .gitignore
 vsc-extension-quickstart.md
+
+images/1.jpeg
+scripts/**
+themes/syntax-source.json
+.github/brand/*.svg
+examples/**
