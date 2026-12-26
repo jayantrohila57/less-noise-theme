@@ -42,7 +42,7 @@ Captures from Visual Studio Code using original example files. The optional [Mat
 3. Install the extension, then open **Preferences: Color Theme**.
 4. Choose **Less Noise Dark** or **Less Noise Light**.
 
-[View on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black)
+[Visit the Less Noise website](https://jayantrohila57.github.io/less-noise-theme/) · [View on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black)
 
 ```sh
 code --install-extension JayantRohila.codethread-black
@@ -62,7 +62,7 @@ The icon's six vertical bars gradually diminish, representing the reduction of v
 
 ## Development and feedback
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Report visibility and contrast issues through [GitHub Issues](https://github.com/jayantrohila57/codethread-black/issues), including the appearance, VS Code version, affected area and a screenshot if possible.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Report visibility and contrast issues through [GitHub Issues](https://github.com/jayantrohila57/less-noise-theme/issues), including the appearance, VS Code version, affected area and a screenshot if possible.
 
 [Changelog](CHANGELOG.md) · [Apache-2.0 license](LICENSE.md) · [Sponsor](https://github.com/sponsors/jayantrohila57)
 

@@ -4,10 +4,10 @@
 	"description": "Focus-first dark and light VS Code themes: quiet workbench, restrained blue and violet syntax, vivid diagnostics, more attention on code.",
 	"version": "2.3.0",
 	"publisher": "jayantrohila",
-	"homepage": "https://github.com/jayantrohila57/codethread-black#readme",
+	"homepage": "https://jayantrohila57.github.io/less-noise-theme/",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/jayantrohila57/codethread-black"
+		"url": "https://github.com/jayantrohila57/less-noise-theme"
 	},
 	"engines": {
 		"vscode": "^1.63.0"
@@ -55,6 +55,6 @@
 		"theme": "dark"
 	},
 	"bugs": {
-		"url": "https://github.com/jayantrohila57/codethread-black/issues"
+		"url": "https://github.com/jayantrohila57/less-noise-theme/issues"
 	}
 }

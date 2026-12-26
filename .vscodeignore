@@ -8,3 +8,4 @@ scripts/**
 themes/syntax-source.json
 .github/brand/*.svg
 examples/**
+docs/**
