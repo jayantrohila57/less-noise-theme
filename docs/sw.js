@@ -1,9 +1,11 @@
 /* Less Noise website: cache only the site's own public static assets. */
-const CACHE = 'less-noise-site-v2.3.0-r3';
+const CACHE = 'less-noise-site-v2.3.0-r4';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
+  "./agent-install.md",
+  "./llms.txt",
   "./assets/dark-css.png",
   "./assets/dark-diagnostics.png",
   "./assets/dark-json.png",
