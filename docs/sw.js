@@ -1,5 +1,5 @@
 /* Less Noise website: cache only the site's own public static assets. */
-const CACHE = 'less-noise-site-v2.3.0-r8';
+const CACHE = 'less-noise-site-v2.3.0-r9';
 const CORE = [
   "./",
   "./index.html",
