@@ -1,5 +1,5 @@
 /* Less Noise website: cache only the site's own public static assets. */
-const CACHE = 'less-noise-site-v2.3.0-r9';
+const CACHE = 'less-noise-site-v2.3.0-r10';
 const CORE = [
   "./",
   "./index.html",
@@ -33,6 +33,7 @@ const CORE = [
   "./assets/responsive/light-tsx-1200.webp",
   "./assets/responsive/light-tsx-700.webp",
   "./assets/svgl/antigravity.svg",
+  "./assets/svgl/css_old.svg",
   "./assets/svgl/cursor_dark.svg",
   "./assets/svgl/cursor_light.svg",
   "./assets/svgl/devin.svg",
@@ -41,7 +42,11 @@ const CORE = [
   "./assets/svgl/gmail.svg",
   "./assets/svgl/grok-dark.svg",
   "./assets/svgl/grok-light.svg",
+  "./assets/svgl/json.svg",
   "./assets/svgl/linkedin.svg",
+  "./assets/svgl/react_dark.svg",
+  "./assets/svgl/react_light.svg",
+  "./assets/svgl/typescript.svg",
   "./assets/svgl/vscode.svg",
   "./assets/svgl/vscodium.svg",
   "./assets/svgl/windsurf-dark.svg",
