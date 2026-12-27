@@ -1,0 +1,1 @@
+Brand SVG marks sourced from [SVGL](https://github.com/pheralb/svgl/tree/main/static/library). Names and logos belong to their respective owners; inclusion indicates compatibility or a link, not endorsement.

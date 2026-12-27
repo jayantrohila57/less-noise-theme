@@ -48,6 +48,12 @@ Captures from Visual Studio Code using original example files. The optional [Mat
 code --install-extension JayantRohila.codethread-black
 ```
 
+### Other VS Code-compatible editors
+
+[Download the official standalone VSIX](https://jayantrohila57.github.io/less-noise-theme/downloads/less-noise-2.3.0.vsix) for Cursor, VSCodium, Grok Build, Windsurf / Devin Desktop, Antigravity, Code OSS and code-server. Use **Extensions: Install from VSIX** in the compatible editor. In VSCodium or code-server, the corresponding CLI also supports `--install-extension path/to/file.vsix`.
+
+Installation has been verified in VS Code and Grok Build (isolated profile); other individual editor visual checks are pending. Open VSX publication is planned. See the [editor compatibility guide](https://jayantrohila57.github.io/less-noise-theme/#compatibility) for details.
+
 ### Existing installations
 
 Less Noise was formerly Codethread Black. The published extension identifier remains `jayantrohila.codethread-black`, and the dark appearance retains its historical settings identifier to preserve existing theme selections and customizations.

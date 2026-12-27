@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jayantrohila57.github.io/less-noise-theme/sitemap.xml
