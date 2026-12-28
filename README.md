@@ -75,3 +75,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Rep
 [Changelog](CHANGELOG.md) · [Apache-2.0 license](LICENSE.md) · [Sponsor](https://github.com/sponsors/jayantrohila57)
 
 Created by Jayant Rohila.
+
+
+## Project completion
+
+**MVP: 100% (4/4)** · **Overall: 67% (6/9)** — milestone-based estimate, 2026-12-28.
+
+The MVP includes both theme variants, packaged and tested in VS Code, published marketplace installation, and installation documentation. Overall milestones completed: dark theme, light theme, package, Visual Studio Marketplace publication, Open VSX publication, and website/support documentation. Remaining: full visual testing in additional editors, the 2.3.1 listing/SEO release, and configured website click analytics. Registry compatibility is not equivalent to a tested installation.
