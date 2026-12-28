@@ -1,8 +1,8 @@
 {
 	"name": "codethread-black",
 	"displayName": "Less Noise Theme",
-	"description": "Focus-first dark and light VS Code themes: quiet workbench, restrained blue and violet syntax, vivid diagnostics, more attention on code.",
-	"version": "2.3.0",
+	"description": "Minimal near-black dark and clean light color themes for VS Code and compatible editors: quiet workbench, restrained blue and violet syntax, vivid diagnostics.",
+	"version": "2.3.1",
 	"publisher": "jayantrohila",
 	"homepage": "https://jayantrohila57.github.io/less-noise-theme/",
 	"repository": {
@@ -28,7 +28,13 @@
 		"neutral",
 		"VS Code",
 		"distraction-free",
-		"borderless"
+		"borderless",
+		"black theme",
+		"black background",
+		"minimalist theme",
+		"Cursor",
+		"VSCodium",
+		"Open VSX"
 	],
 	"categories": [
 		"Themes"
