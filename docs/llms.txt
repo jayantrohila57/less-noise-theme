@@ -5,6 +5,9 @@
 - [Website](https://jayantrohila57.github.io/less-noise-theme/): Gallery, compatibility, features and palette.
 - [Standalone VSIX download](https://jayantrohila57.github.io/less-noise-theme/downloads/less-noise-2.3.0.vsix): Developer-provided package, SHA-256 88c0ab8840b64f4570098d70253df1977e46cf07acae0e203c66e945bdaccfa9.
 - [Official Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black): VS Code install and honest reviews.
+- [Open VSX registry](https://open-vsx.org/extension/jayantrohila/codethread-black): Native distribution to Open VSX clients.
+- [Editor support matrix](https://jayantrohila57.github.io/less-noise-theme/editor-support.md): Supported registries, compatibility sources, verified installation status.
+- [Website metrics and privacy](https://jayantrohila57.github.io/less-noise-theme/analytics.md): Independent registry counts and optional site analytics.
 - [GitHub source](https://github.com/jayantrohila57/less-noise-theme): Apache-2.0, issues, source and changelog.
 
-The original extension identifier remains intact to preserve updates. No runtime code or dependencies. Other editors may vary; native Open VSX publishing is not yet available.
+The original extension identifier remains intact to preserve updates. No runtime code or dependencies. Other editors may vary; Open VSX publishing is live: [Less Noise Theme on Open VSX](https://open-vsx.org/extension/jayantrohila/codethread-black).

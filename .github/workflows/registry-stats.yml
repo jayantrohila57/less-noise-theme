@@ -1,0 +1,19 @@
+name: Registry metrics snapshot
+on:
+  schedule:
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch independently reported registry totals
+        run: python3 scripts/registry-stats.py > registry-stats.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registry-stats
+          path: registry-stats.json
+          retention-days: 90

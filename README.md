@@ -4,7 +4,7 @@
 
 **Less distraction. More code.**
 
-Less Noise is a focus-first color theme for Visual Studio Code. Its understated workbench keeps your attention on the editor, while deliberately visible controls and semantic colors help you navigate, edit, and debug.
+Less Noise is a minimal, focus-first color theme for Visual Studio Code and compatible editors, with a near-black dark theme and clean light theme. Its understated workbench keeps your attention on the editor, while deliberately visible controls and semantic colors help you navigate, edit, and debug.
 
 ## Two appearances
 
@@ -42,7 +42,7 @@ Captures from Visual Studio Code using original example files. The optional [Mat
 3. Install the extension, then open **Preferences: Color Theme**.
 4. Choose **Less Noise Dark** or **Less Noise Light**.
 
-[Visit the Less Noise website](https://jayantrohila57.github.io/less-noise-theme/) · [View on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black)
+[Visit the Less Noise website](https://jayantrohila57.github.io/less-noise-theme/) · [View on the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JayantRohila.codethread-black) · [View on Open VSX](https://open-vsx.org/extension/jayantrohila/codethread-black)
 
 ```sh
 code --install-extension JayantRohila.codethread-black
@@ -50,9 +50,11 @@ code --install-extension JayantRohila.codethread-black
 
 ### Other VS Code-compatible editors
 
+For Cursor, VSCodium, Windsurf, Kiro, Eclipse Theia, code-server and OpenVSCode Server, use the [Open VSX listing](https://open-vsx.org/extension/jayantrohila/codethread-black) when the editor is configured for Open VSX. VS Code for the Web and GitHub Codespaces use the Marketplace. See the [editor support matrix](https://jayantrohila57.github.io/less-noise-theme/editor-support.md) for the installation routes, source documentation and verification status.
+
 [Download the official standalone VSIX](https://jayantrohila57.github.io/less-noise-theme/downloads/less-noise-2.3.0.vsix) for Cursor, VSCodium, Grok Build, Windsurf / Devin Desktop, Antigravity, Code OSS and code-server. Use **Extensions: Install from VSIX** in the compatible editor. In VSCodium or code-server, the corresponding CLI also supports `--install-extension path/to/file.vsix`.
 
-Installation has been verified in VS Code and Grok Build (isolated profile); other individual editor visual checks are pending. Open VSX publication is planned. See the [editor compatibility guide](https://jayantrohila57.github.io/less-noise-theme/#compatibility) for details.
+Installation has been verified in VS Code and Grok Build (isolated profile); other individual editor visual checks are pending. Open VSX publication is live: [Less Noise Theme on Open VSX](https://open-vsx.org/extension/jayantrohila/codethread-black). See the [editor compatibility guide](https://jayantrohila57.github.io/less-noise-theme/#compatibility) for details.
 
 ### Existing installations
 
@@ -68,7 +70,7 @@ The icon's six vertical bars gradually diminish, representing the reduction of v
 
 ## Development and feedback
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Report visibility and contrast issues through [GitHub Issues](https://github.com/jayantrohila57/less-noise-theme/issues), including the appearance, VS Code version, affected area and a screenshot if possible.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for building and testing both themes. Report visibility and contrast issues through [GitHub Issues](https://github.com/jayantrohila57/less-noise-theme/issues), including the appearance, editor and version, affected area and a screenshot if possible.
 
 [Changelog](CHANGELOG.md) · [Apache-2.0 license](LICENSE.md) · [Sponsor](https://github.com/sponsors/jayantrohila57)
 
