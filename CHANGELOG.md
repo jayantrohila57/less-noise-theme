@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.1] – Pending release
+
+- Updated editor compatibility and installation documentation for Marketplace and Open VSX.
+- Improved descriptive listing metadata for near-black dark and clean light themes.
+- No changes to theme palettes, token rules, extension ID, or runtime behavior.
+
 ## [2.3.0] – 2026-12-27
 
 ### Added
